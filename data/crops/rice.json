@@ -1,0 +1,113 @@
+{
+  "name": "Rice",
+  "scientific_name": "Oryza sativa",
+  "telugu_name": "వరి",
+  "category": "cereal",
+  "description": "Rice is the most important staple food crop in India, particularly in Andhra Pradesh and Telangana. It thrives in waterlogged conditions and is a major kharif crop.",
+  "soil": {
+    "type": ["Clay", "Clay loam", "Loamy"],
+    "ph_min": 5.5,
+    "ph_max": 7.0,
+    "ph_ideal": 6.5,
+    "notes": "Rice grows best in heavy clay soils that retain water well. Avoid sandy or gravelly soils."
+  },
+  "climate": {
+    "temperature_min": 20,
+    "temperature_max": 35,
+    "temperature_ideal": 25,
+    "humidity_min": 60,
+    "humidity_max": 90,
+    "rainfall_min": 100,
+    "rainfall_max": 300,
+    "rainfall_unit": "cm/year"
+  },
+  "water": {
+    "requirement": "High",
+    "irrigation_method": ["Flood irrigation", "SRI method", "Alternate wetting and drying"],
+    "notes": "Rice requires standing water of 5–10 cm during vegetative stage. Total water requirement: 900–1200 mm per crop."
+  },
+  "sowing": {
+    "season": ["Kharif (June–July)", "Rabi (November–December)"],
+    "method": ["Transplanting", "Direct seeding", "Drum seeding"],
+    "seed_rate": "25–30 kg/acre for transplanting; 20–25 kg/acre for direct seeding",
+    "spacing": "20 cm × 15 cm (transplanted)",
+    "nursery_period": "25–30 days"
+  },
+  "duration": {
+    "short": "100–115 days",
+    "medium": "120–135 days",
+    "long": "140–155 days"
+  },
+  "fertilizers": {
+    "nitrogen": "60–80 kg/acre",
+    "phosphorus": "20–30 kg/acre",
+    "potassium": "20–30 kg/acre",
+    "schedule": [
+      "Basal: 50% N + full P + full K at transplanting",
+      "Top dressing 1: 25% N at tillering stage (21–25 days)",
+      "Top dressing 2: 25% N at panicle initiation"
+    ],
+    "organic": "Apply 5–10 tonnes of FYM or compost per acre before transplanting",
+    "notes": "Base fertilizer application on soil test results. Over-application of nitrogen causes lodging and disease."
+  },
+  "irrigation": {
+    "schedule": "Maintain 5 cm water during vegetative stage. Drain before harvesting (10 days prior).",
+    "critical_stages": ["Tillering", "Panicle initiation", "Flowering", "Grain filling"]
+  },
+  "pests": [
+    {
+      "name": "Brown Planthopper (BPH)",
+      "telugu_name": "గోధుమ రంగు మిడత",
+      "symptoms": "Hopperburn — yellowing and drying of plants in circular patches",
+      "management": "Use BPH-resistant varieties; avoid excessive nitrogen; use Chlorpyrifos or Imidacloprid if threshold exceeded"
+    },
+    {
+      "name": "Stem Borer",
+      "telugu_name": "కాండం తొలుచు పురుగు",
+      "symptoms": "Dead heart in vegetative stage; White ear in reproductive stage",
+      "management": "Remove and destroy egg masses; use Chlorpyrifos granules in nursery; Coragen spray"
+    },
+    {
+      "name": "Leaf Folder",
+      "telugu_name": "ఆకు మడత పురుగు",
+      "symptoms": "Leaves folded longitudinally with visible greenish frass",
+      "management": "Spray Chlorpyrifos or Profenophos at early infestation"
+    }
+  ],
+  "diseases": [
+    {
+      "name": "Blast",
+      "telugu_name": "వరి బ్లాస్ట్",
+      "pathogen": "Pyricularia oryzae (fungus)",
+      "symptoms": "Diamond-shaped lesions with gray center and brown border on leaves; neck rot at panicle stage",
+      "management": "Use resistant varieties; seed treatment with Carbendazim; spray Tricyclazole or Isoprothiolane"
+    },
+    {
+      "name": "Bacterial Leaf Blight (BLB)",
+      "telugu_name": "బాక్టీరియా ఆకు ముడత",
+      "pathogen": "Xanthomonas oryzae pv. oryzae (bacteria)",
+      "symptoms": "Water-soaked lesions on leaf tips/margins turning yellow-white",
+      "management": "Use resistant varieties; avoid excessive nitrogen; spray copper-based bactericides"
+    },
+    {
+      "name": "Sheath Blight",
+      "telugu_name": "కొఠారు కంపు తెగులు",
+      "pathogen": "Rhizoctonia solani (fungus)",
+      "symptoms": "Oval or irregular lesions on sheath; lesions extend to upper leaves",
+      "management": "Avoid dense planting; spray Hexaconazole or Propiconazole"
+    }
+  ],
+  "harvesting": {
+    "indicators": "80–85% of grains turn golden yellow; 30% moisture content",
+    "method": ["Manual", "Combine harvester"],
+    "yield": "20–30 quintals/acre (average); up to 40 quintals with improved varieties",
+    "post_harvest": "Dry to 14% moisture for storage; store in clean, dry conditions"
+  },
+  "varieties": ["MTU 7029 (Swarna)", "BPT 5204 (Samba Mahsuri)", "MTU 1010", "NLR 34449", "Ranbir Basmati"],
+  "precautions": [
+    "Always base fertilizer application on soil test",
+    "Use certified seeds from reliable sources",
+    "Monitor regularly for early pest/disease detection",
+    "Consult local agricultural extension officer for variety selection"
+  ]
+}

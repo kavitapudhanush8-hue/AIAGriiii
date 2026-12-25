@@ -1,0 +1,23 @@
+{
+  "name": "Mango",
+  "scientific_name": "Mangifera indica",
+  "telugu_name": "మామిడి",
+  "category": "fruit",
+  "description": "Mango is the national fruit of India and a major fruit crop in Andhra Pradesh and Telangana. It is a perennial tree crop with a long economic life of 40+ years.",
+  "soil": {"type": ["Deep loamy", "Sandy loam", "Red laterite"], "ph_min": 5.5, "ph_max": 7.5, "ph_ideal": 6.5, "notes": "Deep, well-drained soils. Cannot tolerate waterlogging. Avoid saline and highly alkaline soils."},
+  "climate": {"temperature_min": 15, "temperature_max": 44, "temperature_ideal": 30, "humidity_min": 40, "humidity_max": 80, "rainfall_min": 75, "rainfall_max": 250, "rainfall_unit": "cm/year", "notes": "Needs dry weather during flowering (December–January). Rain during flowering causes heavy flower/fruit drop."},
+  "water": {"requirement": "Low to Moderate (mature trees)", "irrigation_method": ["Drip", "Basin"], "notes": "Young trees need regular irrigation. Mature trees primarily on rainfall. Stop irrigation during flower induction period (October–November). Resume after fruit set."},
+  "sowing": {"season": ["June–July (rainy season) for planting"], "method": ["Grafted plants (veneer/stone grafting)"], "seed_rate": "40 grafted plants/acre at 10 m × 10 m spacing"},
+  "duration": {"grafted_plants": "3–4 years to first bearing; full bearing at 8–10 years", "economic_life": "40–50 years"},
+  "fertilizers": {
+    "per_tree_adult": {"nitrogen": "1 kg/tree/year", "phosphorus": "0.5 kg/tree/year", "potassium": "1 kg/tree/year"},
+    "schedule": ["Apply half the fertilizer in June–July (post-harvest)", "Remaining half in October–November (before flowering)"],
+    "micronutrients": "Foliar spray of Boron (0.3%) + Zinc (0.5%) at bud burst to improve fruit set",
+    "notes": "Fertilizer dose increases with tree age. Consult ANGRAU recommendations by age."
+  },
+  "pests": [{"name": "Mango Hopper", "telugu_name": "తేనె పురుగు", "symptoms": "Sucking of sap from inflorescence; honeydew; sooty mold; flower/fruit drop", "management": "Spray Imidacloprid or Dimethoate at 50% bud burst and again at full panicle stage"}, {"name": "Fruit Fly", "telugu_name": "పండ్ల ఈగ", "symptoms": "Oviposition punctures on ripening fruit; internal rot; premature fruit drop", "management": "Methyl Eugenol traps (ATANU); cover fruit with bags; Malathion bait spray"}, {"name": "Mango Mealy Bug", "symptoms": "White cottony mass on young shoots; sap sucking", "management": "Apply sticky band around trunk; spray Chlorpyrifos"}],
+  "diseases": [{"name": "Powdery Mildew", "telugu_name": "పిండి తెగులు", "pathogen": "Oidium mangiferae", "symptoms": "White powdery growth on inflorescence, leaves, and young fruits", "management": "Spray Wettable Sulfur (0.3%) or Triadimefon at first sign and repeat 15 days later"}, {"name": "Anthracnose", "pathogen": "Colletotrichum gloeosporioides", "symptoms": "Dark brown spots on leaves, flowers, and fruits; post-harvest fruit rot", "management": "Spray Copper oxychloride or Mancozeb; post-harvest hot water treatment"}, {"name": "Mango Malformation", "pathogen": "Fusarium mangiferae (fungus) + mite complex", "symptoms": "Bunchy top; malformed vegetative/floral shoots; no fruit production", "management": "Remove and burn malformed shoots; spray Naphthalene Acetic Acid (NAA) 200 ppm; control mites"}],
+  "harvesting": {"indicators": "Specific gravity 1.01–1.02; shoulders round; lenticels prominent; 100–110 days from fruit set", "method": ["Manual with pole and clip"], "yield": "3–5 tonnes/acre (young orchards); 8–12 tonnes/acre (mature)", "post_harvest": "Pre-cooling; ethylene ripening at 18–22°C; store at 8–12°C"},
+  "varieties": ["Alphonso (Hapus)", "Banganapalli (AP favorite)", "Totapuri", "Dashehari", "Neelam"],
+  "precautions": ["Spray at 50% bud burst for hopper control — timing is critical", "Never apply urea late — promotes vegetative growth over fruiting", "Malformation has no cure — prune and destroy affected shoots early"]
+}

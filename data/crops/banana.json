@@ -1,0 +1,18 @@
+{
+  "name": "Banana",
+  "scientific_name": "Musa paradisiaca",
+  "telugu_name": "అరటి",
+  "category": "fruit",
+  "description": "Banana is an important fruit crop in Andhra Pradesh and Telangana. It is grown year-round and has a stable market. The Cavendish group varieties are widely grown commercially.",
+  "soil": {"type": ["Sandy loam", "Loam", "Red loam"], "ph_min": 6.0, "ph_max": 7.5, "ph_ideal": 6.5, "notes": "Deep, well-drained soils rich in organic matter. Avoid waterlogged, saline, or very heavy soils."},
+  "climate": {"temperature_min": 18, "temperature_max": 38, "temperature_ideal": 28, "humidity_min": 60, "humidity_max": 90, "rainfall_min": 100, "rainfall_max": 200, "rainfall_unit": "cm/year"},
+  "water": {"requirement": "High", "irrigation_method": ["Drip", "Micro-sprinkler"], "notes": "Drip irrigation is highly recommended. Critical needs during flowering and bunch development. Total: 1800–2000 mm."},
+  "sowing": {"season": ["Year-round planting possible; avoid peak summer"], "method": ["Tissue culture plants", "Sword suckers"], "seed_rate": "400 tissue culture plants/acre; spacing: 1.5 m × 1.5 m or 1.8 m × 1.8 m"},
+  "duration": {"standard": "11–14 months from planting to harvest"},
+  "fertilizers": {"nitrogen": "100–120 kg/acre/year", "phosphorus": "40–50 kg/acre/year", "potassium": "150–200 kg/acre/year (high K requirement)", "schedule": ["Apply in 4–6 splits throughout crop growth", "Fertigation via drip recommended"], "micronutrients": "Foliar spray: Zinc (0.5%), Boron (0.1%), Magnesium (1%)", "notes": "Banana is a heavy potassium feeder. K deficiency causes 'Russian disorder' in leaves."},
+  "pests": [{"name": "Banana Weevil (Rhizome Weevil)", "symptoms": "Wilting; yellowing; tunneling in rhizome and pseudostem base", "management": "Use healthy planting material; soil application of Chlorpyrifos; remove and destroy affected corms"}, {"name": "Aphids", "symptoms": "Honeydew; sooty mold; vector for Banana Bunchy Top Virus", "management": "Mineral oil spray; Dimethoate; control ants that tend aphids"}, {"name": "Thrips (Banana Rust Thrips)", "symptoms": "Rusty-brown scars on fruit skin", "management": "Bunch covers; Dimethoate spray inside bunch"}],
+  "diseases": [{"name": "Panama Wilt (Fusarium Wilt)", "pathogen": "Fusarium oxysporum f.sp. cubense", "symptoms": "Yellowing from lower leaves upward; splitting of pseudostem base; brown vascular discoloration", "management": "No cure; use resistant varieties (Cavendish has some resistance to Race 1); soil fumigation; strict quarantine"}, {"name": "Sigatoka Leaf Spot", "pathogen": "Mycosphaerella musicola", "symptoms": "Yellow streaks becoming brown necrotic spots on leaves", "management": "Spray Mancozeb or Propiconazole; remove affected leaves"}, {"name": "Banana Bunchy Top Virus (BBTV)", "pathogen": "Banana bunchy top virus via aphids", "symptoms": "Stunting; narrow leaves bunched at top; marginal yellowing", "management": "No cure; remove and destroy infected plants; control aphid vector; use virus-indexed planting material"}],
+  "harvesting": {"indicators": "Fingers round in cross-section; skin light green; 75–80% maturity", "method": ["Manual — cut entire bunch"], "yield": "15–25 tonnes/acre", "post_harvest": "Ripen at 18–22°C with ethylene; store at 12–14°C after ripening"},
+  "varieties": ["Grand Naine (Cavendish)", "Robusta", "Poovan", "Nendran"],
+  "precautions": ["Use only virus-indexed tissue culture plants — key to avoiding BBTV", "Panama wilt has no cure — avoid introducing soil from infected areas", "Drip fertigation is highly economical for banana"]
+}

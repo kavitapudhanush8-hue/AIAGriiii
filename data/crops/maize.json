@@ -1,0 +1,92 @@
+{
+  "name": "Maize",
+  "scientific_name": "Zea mays",
+  "telugu_name": "మొక్కజొన్న",
+  "category": "cereal",
+  "description": "Maize is a highly productive cereal crop grown across India. It is used for food, fodder, and industrial purposes. It grows well in a wide range of soil conditions.",
+  "soil": {
+    "type": ["Sandy loam", "Loam", "Silt loam"],
+    "ph_min": 5.8,
+    "ph_max": 7.5,
+    "ph_ideal": 6.5,
+    "notes": "Avoid waterlogged and heavy clay soils. Maize requires well-drained soil."
+  },
+  "climate": {
+    "temperature_min": 18,
+    "temperature_max": 35,
+    "temperature_ideal": 27,
+    "humidity_min": 50,
+    "humidity_max": 80,
+    "rainfall_min": 50,
+    "rainfall_max": 120,
+    "rainfall_unit": "cm/year"
+  },
+  "water": {
+    "requirement": "Moderate",
+    "irrigation_method": ["Drip", "Sprinkler", "Furrow"],
+    "notes": "Critical stages: germination, knee-high, tasseling/silking, and grain filling. Total requirement: 500–800 mm."
+  },
+  "sowing": {
+    "season": ["Kharif (June–July)", "Rabi (October–November)", "Spring (January–February)"],
+    "method": ["Direct sowing"],
+    "seed_rate": "8–10 kg/acre (hybrids); 12–15 kg/acre (composites)",
+    "spacing": "60 cm × 25 cm",
+    "depth": "3–5 cm"
+  },
+  "duration": {
+    "short": "80–90 days",
+    "medium": "95–110 days",
+    "long": "120–130 days"
+  },
+  "fertilizers": {
+    "nitrogen": "50–60 kg/acre",
+    "phosphorus": "25–30 kg/acre",
+    "potassium": "15–20 kg/acre",
+    "schedule": [
+      "Basal: full P + full K + 30% N at sowing",
+      "Top dressing 1: 35% N at knee-high stage (30–35 days)",
+      "Top dressing 2: 35% N at tasseling stage"
+    ],
+    "organic": "Apply 4–6 tonnes FYM/acre before sowing",
+    "notes": "Zinc deficiency is common in maize. Apply 10 kg ZnSO4/acre if deficient."
+  },
+  "pests": [
+    {
+      "name": "Fall Army Worm",
+      "telugu_name": "ఫాల్ ఆర్మీవార్మ్",
+      "symptoms": "Ragged feeding damage on leaves; frass in whorl; rows of holes on leaves",
+      "management": "Early spray of Emamectin benzoate or Chlorantraniliprole; apply sand+lime in whorl"
+    },
+    {
+      "name": "Stem Borer",
+      "symptoms": "Dead heart; shot holes on leaves",
+      "management": "Apply Chlorpyrifos granules in whorl at 15–20 days"
+    }
+  ],
+  "diseases": [
+    {
+      "name": "Northern Leaf Blight",
+      "pathogen": "Exserohilum turcicum (fungus)",
+      "symptoms": "Long elliptical gray-green lesions on leaves",
+      "management": "Use resistant hybrids; spray Mancozeb or Propiconazole"
+    },
+    {
+      "name": "Downy Mildew",
+      "pathogen": "Peronosclerospora sorghi (fungus)",
+      "symptoms": "Chlorotic streaks; white downy growth on lower leaf surface",
+      "management": "Seed treatment with Metalaxyl; avoid waterlogging"
+    }
+  ],
+  "harvesting": {
+    "indicators": "Husks dry and brown; kernels hard; 25–30% moisture at harvest",
+    "method": ["Manual", "Combine harvester"],
+    "yield": "25–35 quintals/acre",
+    "post_harvest": "Dry to 12–14% moisture; store in dry conditions"
+  },
+  "varieties": ["DHM 117", "NK 6240", "P 3396", "Ganga 11"],
+  "precautions": [
+    "Do not grow maize continuously in same field — rotate with legumes",
+    "Monitor for Fall Army Worm weekly from emergence",
+    "Avoid excess nitrogen which promotes lodging"
+  ]
+}

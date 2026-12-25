@@ -1,0 +1,18 @@
+{
+  "name": "Groundnut",
+  "scientific_name": "Arachis hypogaea",
+  "telugu_name": "వేరుశెనగ",
+  "category": "oilseed",
+  "description": "Groundnut (peanut) is an important oilseed crop grown widely in Andhra Pradesh and Telangana. It fixes atmospheric nitrogen and is valuable in crop rotation.",
+  "soil": {"type": ["Sandy loam", "Red sandy loam", "Light loam"], "ph_min": 6.0, "ph_max": 7.0, "ph_ideal": 6.5, "notes": "Well-drained, light-textured soils ideal. Avoid heavy clay soils that impede pod development."},
+  "climate": {"temperature_min": 22, "temperature_max": 35, "temperature_ideal": 30, "humidity_min": 40, "humidity_max": 80, "rainfall_min": 50, "rainfall_max": 100, "rainfall_unit": "cm/year"},
+  "water": {"requirement": "Moderate", "irrigation_method": ["Drip", "Sprinkler", "Furrow"], "notes": "Critical stages: germination, flowering, pegging, and pod filling. Avoid waterlogging."},
+  "sowing": {"season": ["Kharif (June–July)", "Rabi (October–November)"], "method": ["Direct sowing"], "seed_rate": "60–80 kg/acre (shelled)", "spacing": "30 cm × 15 cm", "depth": "4–5 cm"},
+  "duration": {"standard": "100–120 days"},
+  "fertilizers": {"nitrogen": "10–15 kg/acre (N-fixing crop)", "phosphorus": "20–25 kg/acre", "potassium": "15–20 kg/acre", "schedule": ["Basal: all P + all K + 15 kg N as starter"], "calcium": "Apply gypsum (Calcium Sulfate) 100 kg/acre at pegging stage — critical for pod development", "notes": "Being a legume, groundnut fixes N from atmosphere. Apply Rhizobium seed inoculant."},
+  "pests": [{"name": "Tobacco Caterpillar", "symptoms": "Skeletonized leaves; group feeding initially", "management": "Hand pick young larvae; spray Chlorpyrifos or Indoxacarb"}, {"name": "Leaf Miner", "symptoms": "Blister mines on leaves", "management": "Spray Dimethoate or Triazophos"}, {"name": "White Grub", "symptoms": "Wilting; root and pod damage underground", "management": "Soil application of Chlorpyrifos at sowing"}],
+  "diseases": [{"name": "Early Leaf Spot", "pathogen": "Cercospora arachidicola", "symptoms": "Circular brown spots with yellow halo on upper leaf surface", "management": "Spray Mancozeb or Chlorothalonil at 10-day intervals"}, {"name": "Late Leaf Spot", "pathogen": "Cercosporidium personatum", "symptoms": "Dark brown spots without yellow halo on lower surface", "management": "Spray Tebuconazole or Propiconazole"}, {"name": "Stem Rot (Collar Rot)", "pathogen": "Sclerotium rolfsii", "symptoms": "Water-soaked lesion at collar region; white mycelial growth", "management": "Seed treatment with Trichoderma; avoid waterlogging; soil drench with Carbendazim"}],
+  "harvesting": {"indicators": "Inner wall of pods turns dark; leaves yellow and drop", "method": ["Manual uprooting", "Tractor-operated digger"], "yield": "8–12 quintals pods/acre", "post_harvest": "Sun dry pods to 8–10% moisture; store in gunny bags in dry place"},
+  "varieties": ["Kadiri 4", "Kadiri 7", "ICGS 44", "TMV 2", "Narayani"],
+  "precautions": ["Apply gypsum at pegging — most commonly missed critical input", "Use Rhizobium seed inoculant for better N fixation", "Do not delay harvesting — pods will shatter", "Aflatoxin contamination risk — store only well-dried pods"]
+}

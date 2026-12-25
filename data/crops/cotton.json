@@ -1,0 +1,95 @@
+{
+  "name": "Cotton",
+  "scientific_name": "Gossypium hirsutum",
+  "telugu_name": "పత్తి",
+  "category": "cash_crop",
+  "description": "Cotton is the most important commercial fiber crop in India, known as 'White Gold'. Andhra Pradesh and Telangana are major cotton growing states. Bt cotton hybrids dominate cultivation.",
+  "soil": {
+    "type": ["Black cotton soil (Vertisol)", "Deep loam", "Red loam"],
+    "ph_min": 6.5,
+    "ph_max": 8.0,
+    "ph_ideal": 7.0,
+    "notes": "Deep black cotton soils with good water-holding capacity are ideal. Avoid waterlogged soils."
+  },
+  "climate": {
+    "temperature_min": 21,
+    "temperature_max": 35,
+    "temperature_ideal": 28,
+    "humidity_min": 40,
+    "humidity_max": 70,
+    "rainfall_min": 50,
+    "rainfall_max": 100,
+    "rainfall_unit": "cm/year"
+  },
+  "water": {
+    "requirement": "Moderate",
+    "irrigation_method": ["Drip", "Furrow", "Basin"],
+    "notes": "Critical stages: germination, squaring, flowering, and boll development. Total requirement: 600-900 mm."
+  },
+  "sowing": {
+    "season": ["Kharif (June-July)"],
+    "method": ["Direct sowing", "Dibbling"],
+    "seed_rate": "750 g/acre (Bt hybrids)",
+    "spacing": "90 cm × 60 cm",
+    "depth": "3-4 cm"
+  },
+  "duration": {
+    "standard": "150-180 days"
+  },
+  "fertilizers": {
+    "nitrogen": "40-50 kg/acre",
+    "phosphorus": "20-25 kg/acre",
+    "potassium": "20-25 kg/acre",
+    "schedule": [
+      "Basal: full P + full K + 25% N at sowing",
+      "Top dressing 1: 50% N at 30-45 days (squaring)",
+      "Top dressing 2: 25% N at 60-70 days (flowering)"
+    ],
+    "micronutrients": "Boron spray at 1 g/L at squaring and flowering to reduce boll shedding."
+  },
+  "pests": [
+    {
+      "name": "Bollworm Complex",
+      "telugu_name": "పత్తి పురుగు",
+      "symptoms": "Entry holes in squares, flowers, and bolls; frass; premature shedding of floral parts",
+      "management": "Bt cotton provides resistance. Spray Indoxacarb or Chlorantraniliprole. Set pheromone traps."
+    },
+    {
+      "name": "Whitefly",
+      "symptoms": "Yellowing; sticky honeydew; sooty mold; vector for Cotton Leaf Curl Virus",
+      "management": "Yellow sticky traps; spray Spiromesifen 22.9 SC @ 0.9 ml/L"
+    },
+    {
+      "name": "Thrips",
+      "symptoms": "Silvery leaf surface; upward curling of leaves; deformation",
+      "management": "Spray Fipronil 5 SC @ 1.5 ml/L or Spinosad 45 SC @ 0.3 ml/L"
+    }
+  ],
+  "diseases": [
+    {
+      "name": "Cotton Leaf Curl Virus",
+      "pathogen": "Begomovirus (via whitefly)",
+      "symptoms": "Upward leaf curling; vein thickening; enations; stunted plants",
+      "management": "Control whitefly vector; use resistant varieties; remove infected plants"
+    },
+    {
+      "name": "Bacterial Blight",
+      "pathogen": "Xanthomonas axonopodis pv. malvacearum",
+      "symptoms": "Angular water-soaked lesions on leaves; black arm; boll rot",
+      "management": "Use disease-free seeds; spray Copper oxychloride 0.3%"
+    }
+  ],
+  "harvesting": {
+    "indicators": "Bolls split open; 60-70% bolls open; white fluffy fibre visible",
+    "method": ["Manual (2-3 pickings)"],
+    "yield": "8-15 quintals/acre (seed cotton)",
+    "post_harvest": "Dry cotton to 8-9% moisture before ginning or selling"
+  },
+  "varieties": ["NCS 6130", "MRC 7361", "RCH 2 BG II"],
+  "precautions": [
+    "Use only Bt (Bollgard II) certified seeds",
+    "Maintain 15% non-Bt refuge strips as per regulations",
+    "Avoid spraying during flowering to protect pollinators",
+    "Scout fields twice a week for pest monitoring"
+  ]
+}

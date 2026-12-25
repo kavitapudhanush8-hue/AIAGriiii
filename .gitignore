@@ -1,0 +1,60 @@
+# Dependencies
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+eggs/
+*.egg
+.eggs/
+
+# Virtual environments
+venv/
+env/
+.env
+
+# Node
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Models (large files)
+models/*.pkl
+models/*.joblib
+models/*.h5
+models/*.pt
+models/*.pth
+
+# Database
+*.db
+*.sqlite3
+
+# Logs & caches
+*.log
+.pytest_cache/
+backend/.pytest_cache/
+
+# Env variants
+backend/.env
+.env.local
+.env.*.local
+
+# Docker
+.docker/
+
+# Misc
+*.bak
+*.tmp

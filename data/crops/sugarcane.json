@@ -1,0 +1,106 @@
+{
+  "name": "Sugarcane",
+  "scientific_name": "Saccharum officinarum",
+  "telugu_name": "చెరకు",
+  "category": "cash_crop",
+  "description": "Sugarcane is a major cash crop grown in Andhra Pradesh, Telangana, and other states. It is used for sugar production, jaggery making, and as a raw material for bio-ethanol. It is a long-duration crop requiring intensive management.",
+  "soil": {
+    "type": ["Deep loam", "Clay loam", "Alluvial", "Red loam"],
+    "ph_min": 6.0,
+    "ph_max": 7.5,
+    "ph_ideal": 6.8,
+    "notes": "Well-drained, deep soils rich in organic matter are ideal. Avoid shallow, waterlogged, or saline soils."
+  },
+  "climate": {
+    "temperature_min": 21,
+    "temperature_max": 38,
+    "temperature_ideal": 30,
+    "humidity_min": 60,
+    "humidity_max": 80,
+    "rainfall_min": 100,
+    "rainfall_max": 200,
+    "rainfall_unit": "cm/year"
+  },
+  "water": {
+    "requirement": "High",
+    "irrigation_method": ["Drip", "Furrow", "Sprinkler"],
+    "notes": "Sugarcane requires about 1500-2500 mm of water. Drip irrigation with fertigation saves 30-40% water and improves yield. Critical stages: germination, tillering, grand growth."
+  },
+  "sowing": {
+    "season": ["Kharif (June-July)", "Adsali (July-August)", "Suru (January-February)"],
+    "method": ["Sett planting (2-3 budded setts)", "Single bud chip planting (modern)"],
+    "seed_rate": "2.5-3 tonnes/acre (sett planting)",
+    "spacing": "90 cm × 60 cm or 120 cm × 45 cm",
+    "depth": "5-8 cm"
+  },
+  "duration": {
+    "standard": "12-14 months (plant crop)",
+    "ratoon": "10-12 months per ratoon cycle"
+  },
+  "fertilizers": {
+    "nitrogen": "75-100 kg/acre",
+    "phosphorus": "30-40 kg/acre",
+    "potassium": "50-60 kg/acre",
+    "schedule": [
+      "Basal: full P + full K + 25% N at planting",
+      "Top dressing 1: 25% N at 45 days (tillering)",
+      "Top dressing 2: 25% N at 90 days (grand growth)",
+      "Top dressing 3: 25% N at 120 days"
+    ],
+    "organic": "Apply 10-15 tonnes FYM/acre before planting. Pressmud compost is excellent.",
+    "micronutrients": "Apply zinc sulfate 10 kg/acre and ferrous sulfate for iron deficiency"
+  },
+  "pests": [
+    {
+      "name": "Early Shoot Borer",
+      "telugu_name": "తొలి అంకుర తొలుచు పురుగు",
+      "symptoms": "Dead heart in young shoots, frass at entry hole, wilting of growing point",
+      "management": "Release Trichogramma chilonis egg parasitoid (1 lakh/acre); spray Chlorpyrifos 20 EC @ 2 ml/L"
+    },
+    {
+      "name": "Top Shoot Borer",
+      "symptoms": "Dead heart in mature crops; 'onion leaf' symptom; frass visible",
+      "management": "Remove and destroy bored shoots; spray Cartap hydrochloride 4G granules in whorl"
+    },
+    {
+      "name": "Woolly Aphid",
+      "telugu_name": "వూలీ పేను",
+      "symptoms": "White woolly coating on stem; yellowing and wilting; sticky honeydew",
+      "management": "Spray Dimethoate 30 EC @ 2 ml/L or Thiamethoxam 25 WG @ 0.5 g/L"
+    }
+  ],
+  "diseases": [
+    {
+      "name": "Red Rot",
+      "pathogen": "Colletotrichum falcatum (fungus)",
+      "symptoms": "Red discoloration inside stalk with white patches; sour smell; wilting",
+      "management": "Use disease-free setts; treat setts with Carbendazim 0.1%; destroy infected clumps"
+    },
+    {
+      "name": "Smut",
+      "pathogen": "Sporisorium scitamineum (fungus)",
+      "symptoms": "Black whip-like growth from growing point; stunted tillers; loss of cane",
+      "management": "Use smut-resistant varieties; soak setts in Carbendazim 0.1% for 30 min; remove smutted shoots"
+    },
+    {
+      "name": "Grassy Shoot Disease",
+      "pathogen": "Phytoplasma (via leafhopper)",
+      "symptoms": "Excessive thin shoots; pale yellowish color; failure to grow to normal height",
+      "management": "Use disease-free planting material; control leafhoppers with imidacloprid; rogue infected clumps"
+    }
+  ],
+  "harvesting": {
+    "indicators": "Cane at full maturity (12-14 months); Brix reading > 20%; lower leaves dry",
+    "method": ["Manual (harvesting gang)", "Mechanical harvester"],
+    "yield": "40-60 tonnes/acre",
+    "post_harvest": "Crush within 24-48 hours to avoid sugar loss; ratoon the field immediately after harvest"
+  },
+  "varieties": ["Co 86032", "CoA 92081", "Co 671", "CO-M 88121", "NW 5260"],
+  "precautions": [
+    "Use disease-free certified setts or single-bud chip seedlings from nursery",
+    "Trash mulching after harvest conserves moisture and suppresses weeds",
+    "Practice detrashing (removing dry leaves) to reduce pest habitat",
+    "Limit ratoon crop to 2-3 cycles — yield declines after that",
+    "Monitor for woolly aphid especially during dry spells"
+  ]
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "id": "faq_001",
+    "category": "soil",
+    "question": "How do I test my soil pH?",
+    "question_te": "నేల pH ని ఎలా పరీక్షించాలి?",
+    "answer": "You can test soil pH using: 1) Soil testing kit (available at agriculture department offices). 2) Send soil samples to the nearest Soil Testing Laboratory (STL). 3) Use digital pH meter with soil slurry. Ideal pH for most crops is 6.0–7.0. For free soil testing, contact your local Krishi Vigyan Kendra (KVK) or agriculture office.",
+    "tags": ["soil", "pH", "testing"]
+  },
+  {
+    "id": "faq_002",
+    "category": "fertilizer",
+    "question": "What is the difference between DAP and Urea?",
+    "question_te": "DAP మరియు Urea మధ్య తేడా ఏమిటి?",
+    "answer": "Urea contains 46% Nitrogen only — used as top dressing for vegetative growth. DAP (Di-Ammonium Phosphate) contains 18% N + 46% P₂O₅ — used as basal dose at sowing for root and early plant development. Both should be applied based on soil test recommendations, not arbitrarily.",
+    "tags": ["fertilizer", "DAP", "Urea", "nitrogen", "phosphorus"]
+  },
+  {
+    "id": "faq_003",
+    "category": "irrigation",
+    "question": "What is drip irrigation and what are its benefits?",
+    "question_te": "డ్రిప్ నీటిపారుదల అంటే ఏమిటి? దాని ప్రయోజనాలు ఏమిటి?",
+    "answer": "Drip irrigation delivers water directly to the root zone of plants through a network of pipes, tubes and emitters. Benefits: 1) Saves 30–50% water compared to flood irrigation. 2) Reduces weed growth. 3) Reduces disease (leaves stay dry). 4) Enables fertigation (applying fertilizers through drip). 5) Increases crop yield and quality. Government subsidies are available under PM-KUSUM and other schemes.",
+    "tags": ["irrigation", "drip", "water saving"]
+  },
+  {
+    "id": "faq_004",
+    "category": "pest",
+    "question": "How do I identify if my crop has pest damage vs disease damage?",
+    "question_te": "పంటకు పురుగు నష్టమో లేదా తెగులు నష్టమో ఎలా గుర్తించాలి?",
+    "answer": "Pest damage signs: Visible insects/eggs/larvae, chewed leaves/holes, tunneling in stems/fruits, silk/frass present. Disease signs: Spots/lesions with defined margins, powdery/fuzzy growth, wilting without insects, rotting, abnormal color patterns. When in doubt, consult your local agriculture extension officer or send samples to the plant disease diagnostic lab.",
+    "tags": ["pest", "disease", "identification", "diagnosis"]
+  },
+  {
+    "id": "faq_005",
+    "category": "general",
+    "question": "What is crop rotation and why is it important?",
+    "question_te": "పంట మార్పిడి అంటే ఏమిటి? అది ఎందుకు ముఖ్యమైనది?",
+    "answer": "Crop rotation means growing different crops in sequence on the same land. Importance: 1) Breaks pest and disease cycles. 2) Improves soil fertility (legumes fix nitrogen). 3) Improves soil structure. 4) Reduces dependence on pesticides. Example rotation: Rice → Maize → Green gram → Cotton. Avoid growing the same crop family consecutively.",
+    "tags": ["crop rotation", "soil health", "pest management"]
+  },
+  {
+    "id": "faq_006",
+    "category": "fertilizer",
+    "question": "What is organic farming and what organic fertilizers can I use?",
+    "question_te": "సేంద్రీయ వ్యవసాయం అంటే ఏమిటి? ఏ సేంద్రీయ ఎరువులు వాడవచ్చు?",
+    "answer": "Organic farming avoids synthetic chemicals, using natural inputs. Organic fertilizers: 1) FYM (Farm Yard Manure) — 5–10 tonnes/acre improves soil structure and fertility. 2) Vermicompost — 1–2 tonnes/acre; rich in nutrients. 3) Green manure — grow Dhaincha or Sunnhemp and incorporate. 4) Neem cake — 100–200 kg/acre; also controls soil pests. 5) Biofertilizers — Rhizobium, Azospirillum, PSB. 6) Compost — from crop residues and organic waste.",
+    "tags": ["organic", "FYM", "compost", "biofertilizer"]
+  },
+  {
+    "id": "faq_007",
+    "category": "weather",
+    "question": "How does weather affect my farming decisions?",
+    "question_te": "వాతావరణం వ్యవసాయ నిర్ణయాలను ఎలా ప్రభావితం చేస్తుంది?",
+    "answer": "Key weather impacts: 1) Rain — delays harvesting, spreading of diseases, waterlogging risk. 2) High temperature — accelerates crop maturity, increases water need, causes flower drop. 3) Low temperature — frost damage to sensitive crops, affects flowering. 4) Humidity — increases fungal disease risk. 5) Wind — causes lodging in tall crops. Monitor IMD (India Meteorological Department) forecasts and agro-advisories from your state agriculture department.",
+    "tags": ["weather", "climate", "farming decisions"]
+  },
+  {
+    "id": "faq_008",
+    "category": "market",
+    "question": "Where can I get fair prices for my crops?",
+    "question_te": "పంటకు మంచి ధర ఎక్కడ పొందవచ్చు?",
+    "answer": "Options for fair prices: 1) APMC (Agricultural Produce Market Committee) mandis — regulated markets with auction system. 2) e-NAM (National Agriculture Market) — online trading platform for better price discovery. 3) Direct sale to food processing companies or exporters. 4) FPO (Farmer Producer Organizations) — collective bargaining. 5) Government procurement at MSP (Minimum Support Price) for certain crops. Check current MSP at agricoop.nic.in.",
+    "tags": ["market", "MSP", "APMC", "price"]
+  },
+  {
+    "id": "faq_009",
+    "category": "soil",
+    "question": "My soil is too acidic. How do I correct it?",
+    "question_te": "నా నేల చాలా ఆమ్లంగా ఉంది. దాన్ని ఎలా సరిచేయాలి?",
+    "answer": "To raise soil pH (correct acidity): 1) Agricultural lime (CaCO₃) — apply 1–2 tonnes/acre based on soil test. 2) Dolomitic lime — provides both Ca and Mg. 3) Wood ash — small quantities. Mix lime thoroughly with soil 4–6 weeks before sowing. Acidic soils are common in Eastern AP hill areas and high-rainfall zones. Retest soil after 3 months.",
+    "tags": ["soil", "pH", "lime", "acidity"]
+  },
+  {
+    "id": "faq_010",
+    "category": "general",
+    "question": "What government schemes are available for farmers?",
+    "question_te": "రైతులకు ఏ ప్రభుత్వ పథకాలు అందుబాటులో ఉన్నాయి?",
+    "answer": "Key schemes: 1) PM-KISAN — ₹6000/year income support to eligible farmers. 2) Pradhan Mantri Fasal Bima Yojana (PMFBY) — crop insurance. 3) PM-KUSUM — subsidies for solar pumps and drip irrigation. 4) Kisan Credit Card (KCC) — agricultural credit at low interest. 5) Soil Health Card — free soil testing. 6) AP Rythu Bandhu (AP) — investment support. Contact your nearest agriculture office or village-level agricultural assistant (VLA) for enrollment details.",
+    "tags": ["government schemes", "PM-KISAN", "insurance", "subsidies"]
+  }
+]

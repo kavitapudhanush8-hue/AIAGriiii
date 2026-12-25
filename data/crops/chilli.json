@@ -1,0 +1,101 @@
+{
+  "name": "Chilli",
+  "scientific_name": "Capsicum annuum",
+  "telugu_name": "మిర్చి",
+  "category": "spice_vegetable",
+  "description": "Chilli is an extremely important commercial crop in Andhra Pradesh, particularly in Guntur district (India's largest chilli market). It is grown for fresh use, dry form, and export.",
+  "soil": {
+    "type": ["Sandy loam", "Red sandy loam", "Loam"],
+    "ph_min": 6.0,
+    "ph_max": 7.0,
+    "ph_ideal": 6.5,
+    "notes": "Well-drained soils rich in organic matter. Avoid waterlogged or heavy clay soils."
+  },
+  "climate": {
+    "temperature_min": 18,
+    "temperature_max": 35,
+    "temperature_ideal": 28,
+    "humidity_min": 50,
+    "humidity_max": 70,
+    "rainfall_min": 60,
+    "rainfall_max": 120,
+    "rainfall_unit": "cm/year"
+  },
+  "water": {
+    "requirement": "Moderate",
+    "irrigation_method": ["Drip", "Furrow"],
+    "notes": "Drip irrigation saves water and reduces soil-borne diseases. Critical stages: transplanting establishment, flowering, fruit development."
+  },
+  "sowing": {
+    "season": ["Kharif (June–July)", "Rabi (September–October)"],
+    "method": ["Transplanting from nursery"],
+    "seed_rate": "200–250 g/acre",
+    "spacing": "60 cm × 30 cm",
+    "nursery_period": "30–35 days"
+  },
+  "duration": {
+    "standard": "120–150 days from transplanting"
+  },
+  "fertilizers": {
+    "nitrogen": "40–50 kg/acre",
+    "phosphorus": "25–30 kg/acre",
+    "potassium": "25–30 kg/acre",
+    "schedule": [
+      "Basal: 20% N + full P + full K",
+      "Top dressing 1: 40% N at 30 days",
+      "Top dressing 2: 40% N at flowering"
+    ],
+    "micronutrients": "Boron 0.2% + Calcium foliar spray to prevent flower drop",
+    "organic": "4–5 tonnes FYM/acre"
+  },
+  "pests": [
+    {
+      "name": "Thrips",
+      "telugu_name": "తోట పురుగు",
+      "symptoms": "Silvery scars on leaves; curling; vector for Chilli Mosaic Virus",
+      "management": "Blue sticky traps; spray Fipronil, Spinosad, or Acephate"
+    },
+    {
+      "name": "Mites (Yellow mite)",
+      "symptoms": "Downward curling of leaves; bronzing; stunting",
+      "management": "Spray Dicofol, Abamectin, or Spiromesifen"
+    },
+    {
+      "name": "Fruit Borer",
+      "symptoms": "Circular holes in fruits; internal damage",
+      "management": "Pheromone traps; spray Chlorantraniliprole or Spinosad"
+    }
+  ],
+  "diseases": [
+    {
+      "name": "Die Back and Fruit Rot (Anthracnose)",
+      "pathogen": "Colletotrichum capsici (fungus)",
+      "symptoms": "Tip die-back of stems; dark sunken spots on fruits",
+      "management": "Spray Copper hydroxide, Mancozeb, or Hexaconazole; remove infected material"
+    },
+    {
+      "name": "Powdery Mildew",
+      "symptoms": "White powdery growth on leaves; premature leaf drop",
+      "management": "Spray Wettable Sulfur or Triadimefon"
+    },
+    {
+      "name": "Chilli Mosaic Virus",
+      "pathogen": "Cucumber Mosaic Virus (CMV) via aphids",
+      "symptoms": "Mosaic pattern; leaf distortion; stunting",
+      "management": "Control aphid and thrip vectors; remove infected plants; use resistant varieties"
+    }
+  ],
+  "harvesting": {
+    "indicators": "Green: firm, full size. Ripe: red color",
+    "method": ["Manual picking; 4–6 pickings per season"],
+    "yield": "Fresh: 6–10 tonnes/acre; Dry: 800–1200 kg/acre",
+    "post_harvest": "Dry in sun for 5–7 days to 10% moisture; store in cool dry conditions"
+  },
+  "varieties": ["LCA 206 (Pusa Jwala)", "G 4 (Guntur variety)", "Teja (S-17)", "334"],
+  "precautions": [
+    "Guntur district varieties are famous for pungency — choose locally adapted varieties",
+    "Monitor thrips closely as they transmit virus diseases",
+    "Avoid waterlogging which causes root rot",
+    "Consult ANGRAU extension for best local varieties"
+  ]
+}

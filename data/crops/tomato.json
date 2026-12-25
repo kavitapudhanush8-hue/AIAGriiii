@@ -1,0 +1,102 @@
+{
+  "name": "Tomato",
+  "scientific_name": "Solanum lycopersicum",
+  "telugu_name": "టమాట",
+  "category": "vegetable",
+  "description": "Tomato is one of the most widely grown vegetable crops in Andhra Pradesh and Telangana. It is grown year-round and is a high-value commercial crop.",
+  "soil": {
+    "type": ["Sandy loam", "Red loam", "Alluvial"],
+    "ph_min": 6.0,
+    "ph_max": 7.0,
+    "ph_ideal": 6.5,
+    "notes": "Well-drained soils rich in organic matter are ideal. Avoid heavy clay and waterlogged soils."
+  },
+  "climate": {
+    "temperature_min": 15,
+    "temperature_max": 35,
+    "temperature_ideal": 25,
+    "humidity_min": 50,
+    "humidity_max": 70,
+    "rainfall_min": 40,
+    "rainfall_max": 100,
+    "rainfall_unit": "cm/year"
+  },
+  "water": {
+    "requirement": "Moderate",
+    "irrigation_method": ["Drip", "Sprinkler", "Furrow"],
+    "notes": "Drip irrigation preferred. Avoid wetting foliage. Irregular irrigation causes Blossom End Rot and fruit cracking."
+  },
+  "sowing": {
+    "season": ["Kharif (June–July)", "Rabi (October–November)", "Summer (January–February)"],
+    "method": ["Transplanting from nursery"],
+    "seed_rate": "60–80 g/acre",
+    "spacing": "60 cm × 45 cm",
+    "nursery_period": "25–30 days"
+  },
+  "duration": {
+    "standard": "70–120 days from transplanting"
+  },
+  "fertilizers": {
+    "nitrogen": "50–60 kg/acre",
+    "phosphorus": "25–30 kg/acre",
+    "potassium": "30–40 kg/acre",
+    "schedule": [
+      "Basal: 25% N + full P + 50% K at transplanting",
+      "Top dressing 1: 25% N + 25% K at flowering",
+      "Top dressing 2: 25% N at fruit set",
+      "Top dressing 3: 25% N + 25% K at fruit development"
+    ],
+    "micronutrients": "Calcium and Boron foliar spray to prevent Blossom End Rot and improve fruit quality"
+  },
+  "pests": [
+    {
+      "name": "Tomato Fruit Borer",
+      "telugu_name": "టమాట కాయ తొలుచు పురుగు",
+      "symptoms": "Circular holes in fruits; internal feeding; frass at entry hole",
+      "management": "Pheromone traps; spray Spinosad, Emamectin benzoate, or Chlorantraniliprole"
+    },
+    {
+      "name": "Whitefly",
+      "symptoms": "Yellowing; vector for Tomato Yellow Leaf Curl Virus (TYLCV)",
+      "management": "Yellow sticky traps; Imidacloprid/Thiamethoxam spray; use virus-resistant varieties"
+    },
+    {
+      "name": "Leaf Miner",
+      "symptoms": "Serpentine mines on leaves; premature leaf drop",
+      "management": "Spray Abamectin or Cyromazine"
+    }
+  ],
+  "diseases": [
+    {
+      "name": "Early Blight",
+      "pathogen": "Alternaria solani (fungus)",
+      "symptoms": "Dark brown spots with concentric rings (target-board appearance) on older leaves",
+      "management": "Spray Mancozeb, Chlorothalonil, or Copper oxychloride"
+    },
+    {
+      "name": "Late Blight",
+      "pathogen": "Phytophthora infestans (oomycete)",
+      "symptoms": "Water-soaked lesions on leaves/stems/fruits; white sporulation under humid conditions",
+      "management": "Spray Metalaxyl + Mancozeb; avoid overhead irrigation; remove infected plants"
+    },
+    {
+      "name": "Tomato Yellow Leaf Curl Virus (TYLCV)",
+      "pathogen": "Begomovirus (virus via whitefly)",
+      "symptoms": "Yellowing, curling, and upward rolling of leaves; stunted plants",
+      "management": "Control whitefly vector; use virus-resistant varieties; remove infected plants"
+    }
+  ],
+  "harvesting": {
+    "indicators": "Fruits turn pink-red; firm texture",
+    "method": ["Manual"],
+    "yield": "15–25 tonnes/acre",
+    "post_harvest": "Store at 10–15°C; handle carefully to avoid bruising"
+  },
+  "varieties": ["Arka Vikas", "Pusa Ruby", "NS 585", "Rashmi", "Lakshmi"],
+  "precautions": [
+    "Rotate with non-solanaceous crops to break disease cycle",
+    "Use certified virus-free seedlings from nursery",
+    "Monitor for fruit borer from early fruiting stage",
+    "Install pheromone traps for fruit borer monitoring"
+  ]
+}

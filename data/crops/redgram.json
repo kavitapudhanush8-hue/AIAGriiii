@@ -1,0 +1,18 @@
+{
+  "name": "Red Gram (Pigeon Pea)",
+  "scientific_name": "Cajanus cajan",
+  "telugu_name": "కందులు",
+  "category": "pulse",
+  "description": "Red gram (pigeon pea) is an important pulse crop in Andhra Pradesh and Telangana. It is drought tolerant, nitrogen-fixing, and an important source of protein in the diet.",
+  "soil": {"type": ["Sandy loam", "Loam", "Red soils"], "ph_min": 6.0, "ph_max": 7.5, "ph_ideal": 6.5, "notes": "Well-drained soils. Tolerates poor soils. Cannot tolerate waterlogging."},
+  "climate": {"temperature_min": 20, "temperature_max": 35, "temperature_ideal": 28, "humidity_min": 40, "humidity_max": 75, "rainfall_min": 60, "rainfall_max": 100, "rainfall_unit": "cm/year"},
+  "water": {"requirement": "Low (drought tolerant)", "irrigation_method": ["Furrow", "Sprinkler"], "notes": "Usually rainfed. 1–2 irrigations at flowering and pod filling can increase yield significantly."},
+  "sowing": {"season": ["Kharif (June–July)"], "method": ["Direct sowing", "Line sowing"], "seed_rate": "6–8 kg/acre", "spacing": "60 cm × 20 cm (medium duration); 90 cm × 30 cm (long duration)", "depth": "4–5 cm"},
+  "duration": {"short": "120–140 days", "medium": "150–180 days", "long": "200–240 days"},
+  "fertilizers": {"nitrogen": "8–10 kg/acre (starter N; legume fixes own N)", "phosphorus": "20–25 kg/acre", "potassium": "10–15 kg/acre", "schedule": ["All basal at sowing"], "notes": "Seed inoculation with Rhizobium is very beneficial. Apply sulphur 10 kg/acre for yield improvement."},
+  "pests": [{"name": "Pod Borer (Helicoverpa)", "symptoms": "Holes in pods; caterpillar feeding on seeds", "management": "Spray Chlorantraniliprole or Indoxacarb; use pheromone traps"}, {"name": "Podfly", "symptoms": "Small maggots inside pods; damaged seeds", "management": "Spray Dimethoate at pod formation"}, {"name": "Aphids", "symptoms": "Sap sucking; yellowing; sooty mold", "management": "Spray Imidacloprid or Dimethoate"}],
+  "diseases": [{"name": "Wilt", "pathogen": "Fusarium udum", "symptoms": "Wilting; yellowing from top; brown vascular discoloration", "management": "Use resistant varieties; soil treatment with Trichoderma; crop rotation"}, {"name": "Sterility Mosaic Disease (SMD)", "pathogen": "Pigeon pea sterility mosaic virus via mites", "symptoms": "Mosaic; excessive vegetative growth; no pods — 'green plant, no yield'", "management": "Use resistant varieties; control mite vector; remove infected plants"}],
+  "harvesting": {"indicators": "80% pods turn brown-black; plant partly dried", "method": ["Manual cutting of plants; threshing"], "yield": "6–10 quintals/acre", "post_harvest": "Sun dry to 10% moisture; store in air-tight containers to prevent weevil damage"},
+  "varieties": ["LRG 41", "ICPL 87119 (Asha)", "PRG 176", "CO 6"],
+  "precautions": ["SMD is a serious problem — use resistant varieties where available", "Inter-cropping with sorghum or maize is common and beneficial", "Apply Rhizobium seed inoculant for better nitrogen fixation"]
+}
