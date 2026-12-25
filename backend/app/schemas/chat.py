@@ -19,7 +19,7 @@ class ChatRequest(BaseModel):
     """Chat request from frontend."""
     message: str = Field(..., min_length=1, max_length=2000, description="User message")
     conversation_id: Optional[str] = None
-    language: str = Field(default="en", description="Language code: 'en' or 'te'")
+    language: str = Field(default="auto", description="Language code: 'auto', 'en', 'hi', 'te', or 'tenglish'")
 
 
 class ChatResponse(BaseModel):

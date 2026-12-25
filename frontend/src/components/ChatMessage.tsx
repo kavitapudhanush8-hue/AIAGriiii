@@ -48,7 +48,13 @@ export default function ChatMessage({ message, highlighted = false }: ChatMessag
     window.speechSynthesis.cancel();
     const cleanText = message.content.replace(/[*_`#•]/g, ' ');
     const utter = new SpeechSynthesisUtterance(cleanText);
-    utter.lang = /[\u0c00-\u0c7f]/.test(cleanText) || language === 'te' ? 'te-IN' : 'en-IN';
+    utter.lang = /[\u0c00-\u0c7f]/.test(cleanText)
+      ? 'te-IN'
+      : /[\u0900-\u097f]/.test(cleanText)
+      ? 'hi-IN'
+      : language === 'te'
+      ? 'te-IN'
+      : 'en-IN';
     utter.rate = 0.96;
     utter.onend = () => setSpeaking(false);
     utter.onerror = () => setSpeaking(false);

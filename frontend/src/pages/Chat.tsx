@@ -6,12 +6,20 @@
  */
 
 import { useEffect, useRef, useState } from 'react';
-import { Wheat, Trash2, RotateCcw, Sparkles, History, X, MessageSquare, PanelRightOpen, PanelRightClose } from 'lucide-react';
+import { Wheat, Trash2, RotateCcw, Sparkles, History, X, MessageSquare, PanelRightOpen, PanelRightClose, Globe } from 'lucide-react';
 import ChatMessage from '../components/ChatMessage';
 import ChatInput from '../components/ChatInput';
 import { useChat } from '../hooks/useChat';
-import type { QuestionHistoryItem } from '../hooks/useChat';
+import type { QuestionHistoryItem, ChatReplyLanguage } from '../hooks/useChat';
 import { useLanguage } from '../context/LanguageContext';
+
+const CHAT_LANG_OPTIONS: { value: ChatReplyLanguage; label: string }[] = [
+  { value: 'auto', label: '🌐 Auto Detect' },
+  { value: 'en', label: 'English' },
+  { value: 'hi', label: 'हिन्दी (Hindi)' },
+  { value: 'te', label: 'తెలుగు (Telugu)' },
+  { value: 'tenglish', label: 'Tenglish' },
+];
 
 export default function Chat() {
   const { t } = useLanguage();
@@ -19,6 +27,8 @@ export default function Chat() {
   const {
     messages,
     questionHistory,
+    chatLanguage,
+    setChatLanguage,
     isLoading,
     error,
     sendMessage,
@@ -78,7 +88,34 @@ export default function Chat() {
             </div>
           </div>
 
-          <div className="flex items-center gap-2">
+          <div className="flex items-center gap-1.5 sm:gap-2">
+            {/* Reply language selector (Auto / English / Hindi / Telugu / Tenglish) */}
+            <div className="flex items-center gap-1.5">
+              <span className="hidden lg:inline text-[10px] font-bold uppercase tracking-wider text-[#2f5d3e]">
+                LANGUAGE
+              </span>
+              <div className="relative flex items-center">
+                <Globe className="pointer-events-none absolute left-2 w-3.5 h-3.5 text-[#1d5932]" />
+                <select
+                  value={chatLanguage}
+                  onChange={(e) => setChatLanguage(e.target.value as ChatReplyLanguage)}
+                  aria-label="Reply language"
+                  className="appearance-none rounded-lg border border-[#72b58b] bg-[#ecfcf2] pl-7 pr-6 py-1.5 text-xs font-semibold text-[#13331e] shadow-sm focus:outline-none focus:ring-2 focus:ring-[#1f6b3a]/40 cursor-pointer"
+                >
+                  {CHAT_LANG_OPTIONS.map((opt) => (
+                    <option
+                      key={opt.value}
+                      value={opt.value}
+                      className="bg-[#f3fdf6] text-[#13331e]"
+                    >
+                      {opt.label}
+                    </option>
+                  ))}
+                </select>
+                <span className="pointer-events-none absolute right-2 text-[10px] text-[#1d5932]">▾</span>
+              </div>
+            </div>
+
             {error && (
               <button
                 onClick={retryLast}
@@ -191,7 +228,7 @@ export default function Chat() {
         </div>
 
         {/* Input */}
-        <ChatInput onSend={sendMessage} isLoading={isLoading} />
+        <ChatInput onSend={sendMessage} isLoading={isLoading} voiceLang={chatLanguage} />
       </div>
 
       {/* Mobile backdrop for slide-out Question History drawer */}

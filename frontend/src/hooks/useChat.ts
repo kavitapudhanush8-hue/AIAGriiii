@@ -14,7 +14,20 @@ export interface QuestionHistoryItem {
   messageId?: string;
 }
 
+export type ChatReplyLanguage = 'auto' | 'en' | 'hi' | 'te' | 'tenglish';
+
 const HISTORY_STORAGE_KEY = 'agribot_question_history_v1';
+const CHAT_LANG_STORAGE_KEY = 'agribot_chat_language_v1';
+
+function loadSavedChatLanguage(): ChatReplyLanguage {
+  try {
+    const raw = localStorage.getItem(CHAT_LANG_STORAGE_KEY);
+    if (raw === 'auto' || raw === 'en' || raw === 'hi' || raw === 'te' || raw === 'tenglish') return raw;
+  } catch {
+    // ignore
+  }
+  return 'auto';
+}
 
 function loadSavedHistory(): QuestionHistoryItem[] {
   try {
@@ -31,10 +44,20 @@ export function useChat() {
   const { language: appLanguage } = useLanguage();
   const [messages, setMessages] = useState<ChatMessage[]>([]);
   const [questionHistory, setQuestionHistory] = useState<QuestionHistoryItem[]>(loadSavedHistory);
+  const [chatLanguage, setChatLanguageState] = useState<ChatReplyLanguage>(loadSavedChatLanguage);
   const [isLoading, setIsLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [conversationId, setConversationId] = useState<string | undefined>();
   const messageIdCounter = useRef(0);
+
+  const setChatLanguage = useCallback((lang: ChatReplyLanguage) => {
+    setChatLanguageState(lang);
+    try {
+      localStorage.setItem(CHAT_LANG_STORAGE_KEY, lang);
+    } catch {
+      // ignore
+    }
+  }, []);
 
   useEffect(() => {
     try {
@@ -52,7 +75,7 @@ export function useChat() {
   const sendMessage = useCallback(async (content: string, language?: string) => {
     const trimmed = content.trim();
     if (!trimmed || isLoading) return;
-    const effectiveLang = language || appLanguage;
+    const effectiveLang = language || chatLanguage || appLanguage;
 
     setError(null);
 
@@ -116,7 +139,7 @@ export function useChat() {
     } finally {
       setIsLoading(false);
     }
-  }, [isLoading, conversationId, appLanguage]);
+  }, [isLoading, conversationId, chatLanguage, appLanguage]);
 
   const clearChat = useCallback(() => {
     setMessages([]);
@@ -159,6 +182,8 @@ export function useChat() {
   return {
     messages,
     questionHistory,
+    chatLanguage,
+    setChatLanguage,
     isLoading,
     error,
     conversationId,

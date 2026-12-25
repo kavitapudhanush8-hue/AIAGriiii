@@ -221,9 +221,9 @@ export default function Weather() {
         </h2>
         <div className="space-y-3">
           {farming_advisories.map((advisory, i) => (
-            <div key={i} className="flex items-start gap-3 p-3 rounded-xl bg-emerald-50 dark:bg-emerald-900/20 border border-emerald-100 dark:border-emerald-800/30">
-              <CheckCircle2 className="w-4 h-4 text-emerald-500 flex-shrink-0 mt-0.5" />
-              <span className="text-sm text-gray-700 dark:text-gray-300">{advisory}</span>
+            <div key={i} className="flex items-start gap-3 p-3 rounded-xl bg-[#daf4e4] border border-[#9fd4b2]">
+              <CheckCircle2 className="w-4 h-4 text-[#1c6b37] flex-shrink-0 mt-0.5" />
+              <span className="text-sm font-medium text-[#112618]">{advisory}</span>
             </div>
           ))}
         </div>

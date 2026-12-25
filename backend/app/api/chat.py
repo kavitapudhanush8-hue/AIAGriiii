@@ -4,6 +4,7 @@ Provides intelligent farming Q&A without a full LLM.
 """
 
 import uuid
+import re
 import logging
 from datetime import datetime
 import httpx
@@ -311,6 +312,42 @@ def build_response(intent: str, entity: str | None, message: str) -> tuple[str, 
     )
 
 
+TENGLISH_WORDS = {
+    "vari", "panta", "pantaku", "eruvu", "eruvulu", "nela", "nelalu", "neeru",
+    "ela", "enti", "emi", "manchidi", "manchivi", "purugu", "purugulu", "tegulu",
+    "mirchi", "patti", "cheppandi", "cheyali", "kavali", "untaadi", "untundi",
+    "raavali", "pettali", "vachindi", "naku", "naa", "maa", "kosam", "dhara",
+    "dharalu", "vaatavaranam", "varsham", "evaru", "eppudu", "ekkuva", "takkuva",
+    "vundhi", "undi", "vadi", "tella", "pachani", "aaku", "aakulu", "gurinchi",
+}
+
+HINGLISH_WORDS = {
+    "kya", "kaise", "kaun", "fasal", "mitti", "khad", "paani", "pani", "kheti",
+    "mein", "batao", "chahiye", "mera", "meri", "dhan", "gehu", "beej", "dawai",
+    "keede", "bimari", "mausam", "barish", "mandi", "bhav", "kisan", "liye",
+}
+
+
+def detect_reply_language(message: str, requested: str) -> str:
+    """Resolve reply language from explicit selection or auto-detect from user text."""
+    req = (requested or "auto").strip().lower()
+    if req in ("en", "hi", "te", "tenglish"):
+        return req
+
+    # Script checks first (most reliable)
+    if re.search(r"[\u0c00-\u0c7f]", message):
+        return "te"
+    if re.search(r"[\u0900-\u097f]", message):
+        return "hi"
+
+    words = set(re.findall(r"[a-z]+", message.lower()))
+    if len(words & TENGLISH_WORDS) >= 1 and len(words & TENGLISH_WORDS) >= len(words & HINGLISH_WORDS):
+        return "tenglish"
+    if len(words & HINGLISH_WORDS) >= 2:
+        return "hi"
+    return "en"
+
+
 async def call_groq_llm(
     message: str,
     kb_context: str,
@@ -323,8 +360,17 @@ async def call_groq_llm(
         return None, None
 
     lang_note = {
-        "te": "Respond in clear, simple Telugu (తెలుగు) using familiar farming terms.",
-        "hi": "Respond in clear, simple Hindi (हिन्दी) using familiar farming terms.",
+        "te": "Respond strictly in clear, simple Telugu script (తెలుగు) using familiar farming terms.",
+        "hi": "Respond strictly in clear, simple Hindi Devanagari script (हिन्दी) using familiar farming terms.",
+        "tenglish": (
+            "IMPORTANT LANGUAGE RULE: You MUST reply in TENGLISH (Telugu language written in English/Roman letters). "
+            "Do NOT reply in plain English and do NOT use Telugu Unicode script. "
+            "Every sentence must be natural spoken Telugu spelled using English letters (only keep scientific/chemical names or units in English). "
+            "Example style:\n"
+            "- **Matti rakam**: Vari pantaku bankamatti (clay) mariyu clay-loam nelalu chala manchivi. Neeru nilva unde bhoomi avasaram.\n"
+            "- **pH viluva**: Nela pH 5.5 nundi 7.0 madhya undali. Matti test cheyinchukoni eruvulu veyali."
+        ),
+        "en": "Respond in clear, practical English tailored for Indian farmers.",
     }.get(language, "Respond in clear, practical English tailored for Indian farmers.")
 
     system_prompt = (
@@ -347,11 +393,15 @@ async def call_groq_llm(
     if not api_messages or api_messages[-1].get("content") != message:
         api_messages.append({"role": "user", "content": message})
 
+    # Use larger 120B model for multilingual/Tenglish fluency and accuracy
+    model_to_use = "openai/gpt-oss-120b" if language in ("te", "hi", "tenglish") else settings.llm_model
+
     payload = {
-        "model": settings.llm_model,
+        "model": model_to_use,
         "messages": api_messages,
-        "temperature": 0.4,
-        "max_tokens": 700,
+        "temperature": 0.35,
+        "frequency_penalty": 0.3,
+        "max_tokens": 1100,
     }
 
     try:
@@ -403,11 +453,13 @@ async def send_message(request: ChatRequest):
             if ch["source"] not in rag_sources:
                 rag_sources.append(ch["source"])
 
+        resolved_lang = detect_reply_language(request.message, request.language)
+
         llm_text, model_used = await call_groq_llm(
             message=request.message,
             kb_context=combined_context,
             history=conversations[conv_id],
-            language=request.language,
+            language=resolved_lang,
         )
 
         if llm_text:
@@ -428,8 +480,8 @@ async def send_message(request: ChatRequest):
 
         # Phase 8: Persist conversation turns in SQLite
         try:
-            save_chat_message(conv_id, "user", request.message, intent=intent, sources=[], language=request.language)
-            save_chat_message(conv_id, "assistant", response_text, intent=intent, sources=sources, language=request.language)
+            save_chat_message(conv_id, "user", request.message, intent=intent, sources=[], language=resolved_lang)
+            save_chat_message(conv_id, "assistant", response_text, intent=intent, sources=sources, language=resolved_lang)
         except Exception as db_exc:
             logger.warning(f"Failed to persist chat message to SQLite: {db_exc}")
 
@@ -437,7 +489,7 @@ async def send_message(request: ChatRequest):
             response=response_text,
             conversation_id=conv_id,
             intent=intent,
-            language=request.language,
+            language=resolved_lang,
             sources=sources,
         )
 

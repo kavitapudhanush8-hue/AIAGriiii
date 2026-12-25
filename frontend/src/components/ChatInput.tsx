@@ -12,9 +12,10 @@ interface ChatInputProps {
   onSend: (message: string) => void;
   isLoading: boolean;
   disabled?: boolean;
+  voiceLang?: string;
 }
 
-export default function ChatInput({ onSend, isLoading, disabled }: ChatInputProps) {
+export default function ChatInput({ onSend, isLoading, disabled, voiceLang }: ChatInputProps) {
   const { language, t } = useLanguage();
   const [message, setMessage] = useState('');
   const [listening, setListening] = useState(false);
@@ -41,7 +42,8 @@ export default function ChatInput({ onSend, isLoading, disabled }: ChatInputProp
       return;
     }
     const rec = new SpeechRec();
-    rec.lang = language === 'te' ? 'te-IN' : 'en-IN';
+    const effective = voiceLang && voiceLang !== 'auto' ? voiceLang : language;
+    rec.lang = effective === 'te' ? 'te-IN' : effective === 'hi' ? 'hi-IN' : 'en-IN';
     rec.interimResults = false;
     rec.maxAlternatives = 1;
     rec.onstart = () => setListening(true);
