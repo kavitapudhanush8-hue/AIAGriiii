@@ -13,8 +13,10 @@ from typing import Optional, List, Dict, Any
 
 logger = logging.getLogger("agribot.knowledge")
 
-# Path to data directory (relative to project root)
-DATA_DIR = Path(__file__).parent.parent.parent.parent / "data"
+# Path to data directory (supports both local repo layout and Docker /app/data layout)
+_LOCAL_DATA_DIR = Path(__file__).parent.parent.parent.parent / "data"
+_CONTAINER_DATA_DIR = Path(__file__).parent.parent.parent / "data"
+DATA_DIR = _LOCAL_DATA_DIR if _LOCAL_DATA_DIR.exists() else _CONTAINER_DATA_DIR
 
 
 class KnowledgeService:

@@ -7,9 +7,12 @@ This is the entry point for the AgriBot backend API.
 
 import logging
 from contextlib import asynccontextmanager
+from pathlib import Path
 
-from fastapi import FastAPI
+from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.responses import FileResponse
+from fastapi.staticfiles import StaticFiles
 
 from app.config import settings
 from app.api import chat, crops, disease, weather, market, auth, users
@@ -68,6 +71,9 @@ app.include_router(auth.router)
 app.include_router(users.router)
 
 
+STATIC_DIR = Path(__file__).parent.parent / "static"
+
+
 @app.get("/health", response_model=HealthResponse, tags=["system"])
 async def health_check():
     """
@@ -79,7 +85,10 @@ async def health_check():
 
 @app.get("/", tags=["system"])
 async def root():
-    """Root endpoint — API information."""
+    """Serve built React frontend in container deployments, or API info locally."""
+    index_file = STATIC_DIR / "index.html"
+    if index_file.is_file():
+        return FileResponse(index_file)
     return {
         "name": "🌾 AgriBot API",
         "version": "1.0.0",
@@ -87,6 +96,24 @@ async def root():
         "docs": "/docs",
         "health": "/health",
     }
+
+
+if STATIC_DIR.is_dir():
+    assets_dir = STATIC_DIR / "assets"
+    if assets_dir.is_dir():
+        app.mount("/assets", StaticFiles(directory=assets_dir), name="assets")
+    images_dir = STATIC_DIR / "images"
+    if images_dir.is_dir():
+        app.mount("/images", StaticFiles(directory=images_dir), name="images")
+
+    @app.get("/{full_path:path}", include_in_schema=False)
+    async def serve_spa(full_path: str):
+        if full_path.startswith(("api/", "docs", "redoc", "openapi.json")):
+            raise HTTPException(status_code=404, detail="Not found")
+        candidate = (STATIC_DIR / full_path).resolve()
+        if candidate.is_file() and STATIC_DIR.resolve() in candidate.parents:
+            return FileResponse(candidate)
+        return FileResponse(STATIC_DIR / "index.html")
 
 
 if __name__ == "__main__":
